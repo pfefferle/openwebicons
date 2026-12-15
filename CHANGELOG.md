@@ -3,6 +3,8 @@ All notable changes to the OpenWebIcons project will be documented in this file.
 This project adheres to [Semantic Versioning](http://semver.org/).
 
 ## [Unreleased]
+
+## [2.1.0] - 2026-12-15
 ### Added
 - Bluesky, Standard.site, AT Protocol, Tangled and Leaflet icons in a new ATmosphere group
 - Blue colored variant of the Bluesky icon
@@ -10,7 +12,8 @@ This project adheres to [Semantic Versioning](http://semver.org/).
 
 ### Changed
 - Updated the wordpress.org banner to a light background and made the icon background transparent
-- Updated build and development dependencies: Sass 1.105.1, @wordpress/env 11.16.0, adm-zip 0.6.1, fast-uri 3.1.8 and ip-address 10.7.2
+- Updated build and development dependencies, like Sass 1.109.0, @wordpress/env 12.3.0 and svgpath 2.7.2
+- Releases are published to npm by the release workflow
 
 ### Fixed
 - Fediverse symbol links now point to its website and source repository
@@ -158,7 +161,8 @@ This project adheres to [Semantic Versioning](http://semver.org/).
 * **2012-05-05**: Added *federated social web*, *DataPortability* and *Open Web Foundation* Icon
 * **2012-05-03**: Initial Release
 
-[Unreleased]: https://github.com/pfefferle/openwebicons/compare/2.0.0...HEAD
+[Unreleased]: https://github.com/pfefferle/openwebicons/compare/2.1.0...HEAD
+[2.1.0]: https://github.com/pfefferle/openwebicons/compare/2.0.0...2.1.0
 [2.0.0]: https://github.com/pfefferle/openwebicons/releases/tag/2.0.0
 [1.7.0]: https://github.com/pfefferle/openwebicons/compare/1.6.2...1.7.0
 [1.6.2]: https://github.com/pfefferle/openwebicons/compare/1.6.1...1.6.2

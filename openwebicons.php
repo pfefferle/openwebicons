@@ -3,7 +3,7 @@
  * Plugin Name:       OpenWeb Icons
  * Plugin URI:        https://pfefferle.dev/openwebicons/
  * Description:       Adds the OpenWeb Icons, logos of open communities, standards and projects, to the icon library.
- * Version:           2.0.0
+ * Version:           2.1.0
  * Requires at least: 7.1
  * Requires PHP:      7.2
  * Author:            Matthias Pfefferle
