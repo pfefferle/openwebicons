@@ -4,7 +4,7 @@ Tags: icons, fediverse, indieweb, activitypub, block-editor
 Requires at least: 7.1
 Tested up to: 7.1
 Requires PHP: 7.2
-Stable tag: 2.0.0
+Stable tag: 2.1.0
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -44,6 +44,9 @@ Yes. The icons use `currentColor`, so they follow the text color.
 2. A row of Icon blocks with Fediverse icons in a post.
 
 == Changelog ==
+
+= 2.1.0 =
+* New icons: AT Protocol, Bluesky, Leaflet, ShareOpenly, Standard.site and Tangled.
 
 = 2.0.0 =
 * First release as a plugin. Registers all icons with the icon library that came with WordPress 7.1.
