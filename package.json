@@ -36,7 +36,7 @@
   "devDependencies": {
     "@wordpress/env": "^12.0.0",
     "fantasticon": "^4.1.0",
-    "sass": "^1.80.0",
+    "sass": "^2.1.0",
     "svgpath": "^2.6.0",
     "svgson": "^5.3.1"
   },
